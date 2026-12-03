@@ -2,7 +2,7 @@
 
 ## A minimal, monospace theme for Hugo.
 
-Marmot is a Hugo theme written by [Will Fondrie](https://willfondrie.com), because he didn't like the maintenance burden of his former theme. Thus, he started from [Yihui Xie's](https://yihui.org) [XMin](https://github.com/yihui/hugo-xmin) Hugo theme and build his own. It was also inspired by Radek's [Terminal](https://github.com/panr/hugo-theme-terminal) Hugo theme.
+Marmot is a Hugo theme written by [Will Fondrie](https://wfondrie.com), because he didn't like the maintenance burden of his former theme. Thus, he started from [Yihui Xie's](https://yihui.org) [XMin](https://github.com/yihui/hugo-xmin) Hugo theme and build his own. It was also inspired by Radek's [Terminal](https://github.com/panr/hugo-theme-terminal) Hugo theme.
 
 ## Features
 
